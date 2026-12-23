@@ -4,7 +4,7 @@
 
 MEZ Studio sert à régler un calculateur moteur : cartographies, richesse, turbo, stratégies, lecture des logs. MEZ SimECU est un moteur virtuel. Ensemble, ils permettent de créer une carte, de l'envoyer, de rouler et de la corriger **sans voiture ni calculateur**.
 
-> **Version d'essai, moteur virtuel seulement.** Rien n'est encore validé sur un vrai calculateur ni sur un vrai moteur. Ne recopiez pas ces réglages dans une voiture. Logiciel inachevé, proposé pour la durée des essais et non conforme au règlement (UE) 2024/2847.
+> **Version d'essai, moteur virtuel seulement.** L'envoi vers un vrai calculateur est fermé. Rien n'est encore validé sur un vrai calculateur ni sur un vrai moteur. Ne recopiez pas ces réglages dans une voiture. Logiciel inachevé, proposé pour la durée des essais et non conforme au règlement (UE) 2024/2847.
 
 ## Télécharger
 
@@ -58,7 +58,7 @@ Page hébergée par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, C
 
 MEZ Studio tunes an engine ECU: maps, fuelling, boost, strategies and log review. MEZ SimECU is a virtual engine. Together they let you build a map, send it, drive and correct it **without a car or an ECU**.
 
-> **Trial version, virtual engine only.** Nothing has been validated on a real ECU or engine yet. Do not copy these settings into a car. Unfinished software, offered for the testing period only and not compliant with Regulation (EU) 2024/2847.
+> **Trial version, virtual engine only.** Sending to a real ECU is disabled. Nothing has been validated on a real ECU or engine yet. Do not copy these settings into a car. Unfinished software, offered for the testing period only and not compliant with Regulation (EU) 2024/2847.
 
 **Download.** You need 64-bit Windows 10 or 11. Get both `.exe` files from the [latest release](https://github.com/mez-system/mez-telechargements/releases/latest) and run them. The installers are in French; the apps can be switched to English on the Help page.
 
