@@ -1,0 +1,35 @@
+﻿CONDITIONS D'ESSAI DE MEZ STUDIO ET MEZ SIMECU
+
+Version d'essai gratuite, éditée par MEZ System. En installant le logiciel, vous acceptez ces conditions.
+
+1. Ce que c'est
+MEZ Studio et MEZ SimECU sont en cours de développement. Cette version sert à essayer les logiciels avec un moteur virtuel et à donner son avis. Elle n'est pas finie et peut contenir des erreurs. Elle est proposée pour la durée des essais, et pour rien d'autre. Logiciel inachevé, non conforme au règlement (UE) 2024/2847 sur la cyberrésilience.
+
+2. Pas sur un vrai moteur
+Rien n'a encore été validé sur un vrai calculateur ni sur un vrai moteur. Les cartes, les réglages, les puissances et les conseils affichés sont des résultats de simulation. Ne les recopiez pas dans le calculateur d'un véhicule : un mauvais réglage peut casser un moteur, provoquer un incendie ou un accident.
+
+3. Ce que vous pouvez faire
+Installer et utiliser gratuitement les deux logiciels, chez vous ou dans votre atelier, sur autant de PC que vous voulez. Vos projets, vos cartes et vos logs restent à vous.
+
+4. Ce qui n'est pas permis
+Vendre les logiciels, les redistribuer modifiés ou les présenter comme les vôtres. Pour les partager, donnez le lien de téléchargement officiel. Les droits que la loi vous donne sur un logiciel restent intacts.
+
+5. Vos données
+Les logiciels ne demandent aucun compte et n'envoient ni vos projets, ni vos logs, ni statistiques. Si les mises à jour sont ouvertes, ils demandent à GitHub s'il existe une nouvelle version : GitHub reçoit alors votre adresse IP, le nom du logiciel et sa version. Ce contrôle se désactive dans Aide, Mises à jour. Un fichier « Demander de l'aide » n'est envoyé que si vous l'envoyez vous-même.
+
+6. Vos retours
+MEZ System peut utiliser librement vos remarques pour améliorer ses produits, sans publier votre nom ni vos fichiers.
+
+7. Garantie et responsabilité
+Cette version gratuite est fournie en l'état, sans garantie de fonctionnement. Dans les limites permises par la loi, MEZ System ne répond pas des dommages causés par une utilisation contraire à l'article 2. Rien ici ne limite les droits que la loi interdit de limiter.
+
+8. Droit applicable
+Droit français.
+
+Les logiciels libres utilisés et leurs licences sont dans LICENCES-TIERS.txt, dans le même dossier. Les marques de véhicules, de moteurs et de pièces citées appartiennent à leurs propriétaires. MEZ System n'est ni lié à eux ni approuvé par eux.
+
+------------------------------------------------------------
+
+TRIAL TERMS (English summary; the French text prevails)
+
+Free trial version published by MEZ System. By installing it you accept these terms. It is unfinished software, offered only for the testing period and only for testing with a virtual engine. It does not comply with Regulation (EU) 2024/2847 (Cyber Resilience Act). Nothing has been validated on a real ECU or a real engine: do not copy its maps, settings or advice into a vehicle, as this may cause engine damage, fire or an accident. You may use it free of charge at home or in your workshop. You may not sell it, redistribute modified copies or present it as your own. The software sends no projects, logs or statistics; when updates are open it asks GitHub whether a newer version exists, which you can turn off. It is provided as is, without warranty, to the extent permitted by law. French law applies. Vehicle, engine and part brands belong to their owners, who are not affiliated with MEZ System.
