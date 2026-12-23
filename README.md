@@ -38,9 +38,9 @@ Les tutoriels sont dans le menu Démarrer, dossiers « MEZ Studio » et « MEZ S
 Dites-nous ce qui bloque, ce qui manque et ce qui n'est pas clair.
 
 - **Avec un compte GitHub** : [écrire un retour](https://github.com/mez-system/mez-telechargements/issues/new/choose). Il est public.
-- **Sans compte** : ADRESSE-A-COMPLETER
+- **Sans compte** : [formulaire du site](https://mez-system.fr/idees.html), ou e-mail à mezecu.contact@gmail.com. Votre message reste privé.
 
-Pour un problème sur une carte, ouvrez dans Studio **Aide › Demander de l'aide** et joignez le fichier `.mezaide` à votre e-mail. Il contient votre carte, vos réglages et, si vous le choisissez, un log. Studio ne l'envoie jamais tout seul.
+Pour un problème sur une carte, ouvrez dans Studio **Aide › Demander de l'aide** et envoyez le fichier `.mezaide` à mezecu.contact@gmail.com. Ne le publiez pas. Il contient votre carte, vos réglages et, si vous le choisissez, un log. Studio ne l'envoie jamais tout seul.
 
 ## Vos données
 
@@ -48,7 +48,7 @@ Les logiciels n'envoient ni vos projets, ni vos logs, ni statistiques. Le détai
 
 ## Éditeur
 
-MEZ System. MENTIONS-A-COMPLETER
+MEZ est un projet personnel et non commercial. Rien n'est en vente. Site : [mez-system.fr](https://mez-system.fr). Éditeur : [mentions légales](https://mez-system.fr/mentions-legales.html).
 
 Page hébergée par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
 
@@ -64,4 +64,4 @@ MEZ Studio tunes an engine ECU: maps, fuelling, boost, strategies and log review
 
 **Windows warning.** The installers are not code-signed yet. If you see "Windows protected your PC", check that the file came from this page, then choose **More info** and **Run anyway**. If Smart App Control blocks the file, do not turn it off for us: use another PC or wait for a signed version.
 
-**Feedback.** [Open an issue](https://github.com/mez-system/mez-telechargements/issues/new/choose) (public), or write to ADRESSE-A-COMPLETER.
+**Feedback.** [Open an issue](https://github.com/mez-system/mez-telechargements/issues/new/choose) (public), or write to mezecu.contact@gmail.com (private). MEZ is a personal, non-commercial project: [mez-system.fr](https://mez-system.fr).
