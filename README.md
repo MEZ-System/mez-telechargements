@@ -2,7 +2,7 @@
 
 *[English below](#english)*
 
-MEZ Studio sert à régler un calculateur moteur : cartographies, richesse, turbo, stratégies, lecture des logs. MEZ SimECU est un moteur virtuel. Ensemble, ils permettent de créer une carte, de l'envoyer, de rouler et de la corriger **sans voiture ni calculateur**.
+MEZ Studio sert à régler un calculateur moteur : cartographies, richesse, turbo, stratégies, lecture des logs. MEZ SimECU est un moteur virtuel. Ensemble, ils permettent de créer une carto, de l'envoyer, de rouler et de la corriger **sans voiture ni calculateur**.
 
 > **Version d'essai, moteur virtuel seulement.** L'envoi vers un vrai calculateur est fermé. Rien n'est encore validé sur un vrai calculateur ni sur un vrai moteur. Ne recopiez pas ces réglages dans une voiture. Logiciel inachevé, proposé pour la durée des essais et non conforme au règlement (UE) 2024/2847.
 
@@ -28,7 +28,7 @@ Pour contrôler un fichier, comparez son empreinte à celle de `SHA256SUMS.txt`,
 ## Premier essai, environ 30 minutes
 
 1. Ouvrez SimECU, puis Studio, et connectez Studio au moteur virtuel.
-2. Dans Studio, suivez « Rouler au plus vite » : choisissez votre moteur, créez la carte de départ et envoyez-la.
+2. Dans Studio, suivez « Rouler au plus vite » : choisissez votre moteur, créez la carto de départ et envoyez-la.
 3. Dans SimECU, conduisez. Enregistrez un log dans Studio, puis essayez AutoTune.
 
 Les tutoriels sont dans le menu Démarrer, dossiers « MEZ Studio » et « MEZ SimECU ».
@@ -40,7 +40,7 @@ Dites-nous ce qui bloque, ce qui manque et ce qui n'est pas clair.
 - **Avec un compte GitHub** : [écrire un retour](https://github.com/mez-system/mez-telechargements/issues/new/choose). Il est public.
 - **Sans compte** : [formulaire du site](https://mez-system.fr/idees.html), ou e-mail à mezecu.contact@gmail.com. Votre message reste privé.
 
-Pour un problème sur une carte, ouvrez dans Studio **Aide › Demander de l'aide** et envoyez le fichier `.mezaide` à mezecu.contact@gmail.com. Ne le publiez pas. Il contient votre carte, vos réglages et, si vous le choisissez, un log. Studio ne l'envoie jamais tout seul.
+Pour un problème sur une carto, ouvrez dans Studio **Aide › Demander de l'aide** et envoyez le fichier `.mezaide` à mezecu.contact@gmail.com. Ne le publiez pas. Il contient votre carto, vos réglages et, si vous le choisissez, un log. Studio ne l'envoie jamais tout seul.
 
 ## Vos données
 
