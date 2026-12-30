@@ -6,6 +6,12 @@ MEZ Studio sert à régler un calculateur moteur : cartographies, richesse, turb
 
 > **Version d'essai, moteur virtuel seulement.** L'envoi vers un vrai calculateur est fermé. Rien n'est encore validé sur un vrai calculateur ni sur un vrai moteur. Ne recopiez pas ces réglages dans une voiture. Logiciel inachevé, proposé pour la durée des essais et non conforme au règlement (UE) 2024/2847.
 
+![MEZ Studio, table de remplissage](images/studio-cartographies.jpg)
+
+| MEZ SimECU, le moteur virtuel | AutoTune dans MEZ Studio |
+|---|---|
+| ![MEZ SimECU, conduite du moteur virtuel](images/simecu-simuler.jpg) | ![AutoTune en direct avec le moteur virtuel](images/studio-autotune-direct.jpg) |
+
 ## Télécharger
 
 Il faut un PC sous Windows 10 ou 11, 64 bits. Aucun compte n'est nécessaire.
@@ -26,6 +32,10 @@ Si Windows 11 bloque le fichier sans proposer ce choix, le « Contrôle intellig
 Pour contrôler un fichier, comparez son empreinte à celle de `SHA256SUMS.txt`, dans la même version. Dans PowerShell : `Get-FileHash .\nom-du-fichier.exe`
 
 ## Premier essai, environ 30 minutes
+
+**Pour regarder d'abord :** dans Studio, page « Rouler au plus vite », cliquez sur **Ouvrir l'exemple**. Il contient un moteur virtuel, sa carto et un roulage.
+
+**Pour essayer vous-même :**
 
 1. Ouvrez SimECU, puis Studio, et connectez Studio au moteur virtuel.
 2. Dans Studio, suivez « Rouler au plus vite » : choisissez votre moteur, créez la carto de départ et envoyez-la.
