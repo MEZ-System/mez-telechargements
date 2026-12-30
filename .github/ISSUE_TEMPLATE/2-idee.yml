@@ -1,0 +1,14 @@
+name: Une idée ou un avis / An idea or an opinion
+description: Ce qui manque, ce qui plaît, ce qui est mieux ailleurs
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: avis
+    attributes:
+      label: Votre avis / Your feedback
+      description: "Ce message est public. / This message is public."
+    validations: { required: true }
+  - type: input
+    id: ailleurs
+    attributes:
+      label: Un logiciel que vous utilisez déjà / Software you already use

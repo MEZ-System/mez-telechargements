@@ -1,0 +1,37 @@
+name: Un problème / A problem
+description: Quelque chose ne marche pas ou n'est pas clair
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Ce message est public. N'y mettez ni nom, ni adresse, ni plaque. / This message is public."
+  - type: dropdown
+    id: logiciel
+    attributes:
+      label: Logiciel / App
+      options: ["MEZ Studio", "MEZ SimECU", "Les deux / Both", "Installation"]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Dans Studio : Aide, À propos. C'est aussi dans le nom de l'installateur."
+      placeholder: "1.8.xxx"
+    validations: { required: true }
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Que s'est-il passé ? / What happened?
+      description: "Ce que vous avez fait, ce que vous attendiez, ce que vous avez vu. Une capture d'écran aide beaucoup."
+    validations: { required: true }
+  - type: input
+    id: moteur
+    attributes:
+      label: Moteur choisi / Engine
+      placeholder: "Ex. : Toyota 2JZ-GTE"
+  - type: dropdown
+    id: gravite
+    attributes:
+      label: Est-ce que ça vous a arrêté ? / Did it stop you?
+      options: ["Oui, impossible de continuer / Yes", "Non, j'ai trouvé un autre moyen / Workaround", "Non, juste gênant / Minor"]
+    validations: { required: true }
